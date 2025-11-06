@@ -34,7 +34,7 @@ I’m currently learning **C++**, exploring **data structures**, and building sm
 
 ---
 
-⭐ *Thanks for visiting my profile! Feel free to check out my projects and follow my learning journey.*  
+⭐ *Thanks for visiting my profile! Feel free to reach out and follow my learning journey.*  
 
 
 
